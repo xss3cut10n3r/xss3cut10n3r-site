@@ -33,7 +33,7 @@ I appreciate [lichess.org/broadcast](https://lichess.org/broadcast), but the int
 
 ## WatchChess.org
 
-The platform I built seeks to change all of that. It lists every event in one place, whether live, in progress or upcoming, with its location, top players, average rating and the time play resumes. You can search for events by player name or country and filter them by average rating, which no other platform lets you do. It also features one Game of the Day, an exciting game played on that exact day. There are no streams and no ads. It can currently serve up to 10,000 concurrent viewers, and it is portable and scalable if people are interested in it.
+The platform I built seeks to change all of that. It lists every event in one place, whether live, in progress or upcoming, with its location, top players, average rating and the time play resumes. You can search for events by player name or country and filter them by average rating. It also features one Game of the Day, an exciting game played on that exact day. There are no streams and no ads. It can currently serve up to 10,000 concurrent viewers, and it is portable and scalable if people are interested in it.
 
 Chess.com may have killed Chessbomb and chess24, but I will never sell WatchChess.org to Chess.com. Inspired by Thibault and the folks at Lichess.org, WatchChess.org will be registered as a non-profit in the Netherlands, and donations will be used to improve the site.
 
