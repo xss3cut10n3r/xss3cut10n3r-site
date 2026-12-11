@@ -8,7 +8,7 @@ featured: true
 tags: ["chess", "WatchChess", "non-profit"]
 ---
 
-I follow chess tournaments around the world all the time, and the viewing experience has gradually deteriorated. Commentary quality has decreased and the number of ads - even during a world championship match - have begun to rival sports like the NFL. But more importantly, the accessibility of chess event viewing has decreased. I have always wanted a reliable platform that was strictly for viewing chess events. [WatchChess.org](https://watchchess.org) is that platform.
+I follow chess tournaments around the world all the time, and the viewing experience has gradually deteriorated. Commentary quality has decreased and the number of ads - even during a world championship match - has begun to rival sports like the NFL. But more importantly, the accessibility of chess event viewing has decreased. I have always wanted a reliable platform that was strictly for viewing chess events. [WatchChess.org](https://watchchess.org) is that platform.
 
 ## Corporate Greed
 
