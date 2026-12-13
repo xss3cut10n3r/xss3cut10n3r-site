@@ -5,7 +5,7 @@ description: "As the title suggests, a place to watch chess."
 date: 2026-12-11
 draft: false
 featured: true
-tags: ["chess", "WatchChess", "non-profit"]
+tags: ["chess", "WatchChess"]
 ---
 
 I follow chess tournaments around the world all the time, and the viewing experience has gradually deteriorated. Commentary quality has decreased and the number of ads - even during a world championship match - has begun to rival sports like the NFL. But more importantly, the accessibility of chess event viewing has decreased. I have always wanted a reliable platform that was strictly for viewing chess events. [WatchChess.org](https://watchchess.org) is that platform.
@@ -35,6 +35,6 @@ I appreciate [lichess.org/broadcast](https://lichess.org/broadcast), but the int
 
 The platform I built seeks to change all of that. It lists every event in one place, whether live, in progress or upcoming, with its location, top players, average rating and the time play resumes. You can search for events by player name or country and filter them by average rating. It also features one Game of the Day, an exciting game played on that exact day. There are no streams and no ads. It can currently serve up to 10,000 concurrent viewers, and it is portable and scalable if people are interested in it.
 
-Chess.com may have killed Chessbomb and chess24, but I will never sell WatchChess.org to Chess.com. Inspired by Thibault and the folks at Lichess.org, WatchChess.org will be registered as a non-profit in the Netherlands, and donations will be used to improve the site.
+WatchChess.org will be registered in the Netherlands as an eenmanszaak (a sole proprietorship), and donations will be used to improve the site.
 
 ![The WatchChess.org home page](/images/watchchess/watchchess-home.png)
